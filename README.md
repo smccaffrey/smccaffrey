@@ -1,17 +1,20 @@
-
-
-<img alt="Night Coding" src="./assets/Hand%20Wave.gif" width='40' align="left"/><h2>Hey there! I'm Sam</h2>
-
-<!-- ## 👋 &nbsp;Hey there! I'm Aditya -->
+<img alt="Hand Wave" src="./assets/Hand%20Wave.gif" width='40' align="left"/><h2>Hey there! I'm Sam</h2>
 
 ### 👨🏻‍💻 &nbsp;About Me
 
-- Full Stack Data Engineer.
-- Trying to bridge the gap between data and its consumers.
-- Currently working in AdTech. Previously worked in CPG, Banking, FinTech, and social.
-- Building a used PC hardware marketplace [here](https://gearbin.store) 👀
+- Full Stack Data Engineer, trying to bridge the gap between data and the people who use it.
+- Currently working in AdTech. Previously in CPG, Banking, FinTech, and Social.
+- Building things on the side 👇
 
 <img alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" align="right"/>
+
+### 🚀 &nbsp;What I'm Building
+
+#### 🧱 [Plinth](https://useplinth.cloud)
+A hosting platform for full-stack web apps. One git repo becomes a Postgres database, a Python (FastAPI) backend, and a React frontend, deployed on every push. It's built to be driven by AI agents as well as people: an MCP server lets an assistant create, deploy, and manage apps end to end.
+
+#### 🖥️ [Gearbin](https://gearbin.store)
+A marketplace for buying and selling used PC hardware: GPUs, CPUs, and everything else sitting in your closet.
 
 ### 🛠 &nbsp;Tech Stack
 
@@ -49,8 +52,7 @@
 ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=flat&logo=google-cloud&logoColor=white)&nbsp;
 ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=flat&logo=amazon-aws&logoColor=white)&nbsp;
 ![Vercel](https://img.shields.io/badge/vercel-%23000000.svg?style=flat&logo=vercel&logoColor=white)&nbsp;
-![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=flat&logo=render&logoColor=white)&nbsp;
-
+![Render](https://img.shields.io/badge/Render-46E3B7.svg?style=flat&logo=render&logoColor=white)&nbsp;
 
 ### ⚙️ &nbsp;GitHub Analytics
 
